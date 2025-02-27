@@ -1,8 +1,9 @@
 # Classes
 
-A **class** is a programmer-defined data type that encapsulates related data, or **member variables**, and functions that operate on that data (member functions).
-- Classes describe the properties that all of it's instances, or **objects**, will have.
+- A **class** is a programmer-defined data type that encapsulates related data, or **member variables**, and functions that operate on that data (**methods**).
+- Classes describe the properties that all of it's instances, or **objects**, will have. 
 
+### Class Declaration
 **A class declaration has the following format:**
 
 ![image](https://github.com/user-attachments/assets/2c4b8a85-be2e-4190-b021-d58eeec67da8)
@@ -15,9 +16,28 @@ A **class** is a programmer-defined data type that encapsulates related data, or
 
 <img width="306" alt="image" src="https://github.com/user-attachments/assets/f2e5ea26-3786-442f-af35-ad2366ef9dd1" />
 
+### Methods
+- A **method**, also known as a _member function_, is a function that operates on the data of a class.
+
+**Types of Methods include:**
+
+1. **Accessor/getter** methods: Accesses a member variable but does _not_ modify it.
+
+- ex: `int getSide();`
+
+2. **Mutator/Setter** methods: Modifies a member variable
+
+- ex: `int setSide();`
+
+You can place the entire method definition inside the class declaration, **_or_** you can place the prototype within the class declaration and then define the method after the class using the **scope resolution operator (::)**
+
+**Scope Resolution Operator (::) Example:**
+
+`int Square::getSide() { return side; }`
+
 # Objects
 
-An **object** is an instance of a class that is defined just like other variables.
+- An **object** is an instance of a class that is defined just like other variables.
 
 For example, looking at the "square" class shown before, we could declare two separate square objects by using the following:
 
