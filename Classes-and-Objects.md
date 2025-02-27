@@ -1,6 +1,6 @@
 # Classes
 
-A **class** is a programmer-defined data type that encapsulates related variables (member data) and functions that operate on that data (member functions).
+A **class** is a programmer-defined data type that encapsulates related data (member variables) and functions that operate on that data (member functions).
 - Classes describe the properties that all of it's instances, or **objects**, will have.
 
 **A class declaration has the following format:**
