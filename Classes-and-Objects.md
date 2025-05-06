@@ -4,6 +4,13 @@
 - Classes describe the properties that all of it's instances, or **objects**, will have.
 - **Class variables** are shared among all instances of a class and are declared as **static**, meaning that they retain their value across all objects of a class.
 
+### Access Specifiers
+**Access Specifiers** control the access to members of a Class. Members are declared as either **public**, **private**, or **protected**:
+- **public**: Accessible by functions outside of the class
+- **private**: Only accessible by functions/members of the class
+- **protected**: Accessible by the class itself and sub classes, but not external code
+
+
 ### Class Declaration
 **A class declaration has the following format:**
 
