@@ -27,6 +27,8 @@
 
 `class  derived_class_name : access-specifier  base_class_name`
 
+- **Multiple Inheritance** describes a class inheriting from more than one base class, allowing the sub class to gain functionality from multiple sources.
+
 **Inheritance Example:**
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/2dc11afa-4447-4250-bfb5-aa0a9018608f" />
