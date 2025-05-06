@@ -96,7 +96,7 @@
 
 <img width="484" alt="image" src= "https://github.com/user-attachments/assets/6188e099-8388-4d87-b6c2-a4ba271d0445">
 
-### References and Resources:
+# References and Resources:
 [Encapsulation in C++](https://www.geeksforgeeks.org/encapsulation-in-cpp/)
 
 [Inheritance in C++](https://www.geeksforgeeks.org/inheritance-in-c/)
