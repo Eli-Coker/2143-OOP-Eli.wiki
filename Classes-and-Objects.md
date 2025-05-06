@@ -9,10 +9,6 @@
 
 ![image](https://github.com/user-attachments/assets/2c4b8a85-be2e-4190-b021-d58eeec67da8)
 
-**Access Specifiers** control the access to members of a Class. Members are declared as either **public** or **private**:
-- **public**: Accessible by functions outside of the class
-- **private**: Only accessible by functions/members of the class
-
 **Class Example:**
 
 <img width="306" alt="image" src="https://github.com/user-attachments/assets/f2e5ea26-3786-442f-af35-ad2366ef9dd1" />
@@ -30,7 +26,12 @@
 
 - ex: `int setSide();`
 
-- **Static Methods** are methods that are used across all instances of a class. They are declared using the **static** keyword and can only access other static members.
+### Static Keyword, Classes, and Methods
+- The **Static Keyword** is used to allow variables to retain their value, prevent methods from overridden, and prevent classes from being instantiated.
+
+- **Static Classes** are classes that **cannot** be instantiated and contain **only static members/methods/variables**
+
+- **Static Methods** are methods that are used across all instances of a class that can only access other static members.
 
 You can place the entire method definition inside the class declaration, **_or_** you can place the prototype within the class declaration and then define the method after the class using the **scope resolution operator (::)**
 
