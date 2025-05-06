@@ -33,7 +33,7 @@ The **SOLID** Principles are five core design guidelines that improve maintainab
 
 Other Creational Patterns:
 - **Factory Method Pattern** - Defines an interface for creating objects, letting subclasses decide the instantiation.
-- **Prototype Pattern** - 
+- **Prototype Pattern** - Cloning an object rather than creating a new one.
 
 ### Structural Patterns
 - **Adapter:** Allows incompatible interfaces to work together.
