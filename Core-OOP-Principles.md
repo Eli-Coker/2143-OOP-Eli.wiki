@@ -83,6 +83,8 @@
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9c586a82-1d65-4fb8-a4ce-ec94bf36ce74" />
 
+### Virtual Keyword and Virtual Functions
+
 ### References and Resources:
 [Encapsulation in C++](https://www.geeksforgeeks.org/encapsulation-in-cpp/)
 
