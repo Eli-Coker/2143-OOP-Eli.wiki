@@ -10,6 +10,9 @@
 - **private**: Only accessible by functions/members of the class
 - **protected**: Accessible by the class itself and sub classes, but not external code
 
+### Friend Keyword and Functions
+- The **friend** keyword in C++ allows a function or class to access the private/protected members of another class
+- A **friend function** is a function outside of a class with access to private/protected members
 
 ### Class Declaration
 **A class declaration has the following format:**
