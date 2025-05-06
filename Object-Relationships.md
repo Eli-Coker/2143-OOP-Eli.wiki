@@ -45,5 +45,5 @@
 - **Encapsulation** differs from abstraction as encapsulation focuses on how data is hidden and accessed within a class, whereas abstraction focuses on hiding implementation and only exposing essential functionality.
 Both encapsulation and abstraction are considered forms of “information hiding”. Encapsulation hides the internal state of an object and its data by restricting access, while abstraction hides implementation complexity.
 
-### References and Resources:
+# References and Resources:
 [Association, Composition, and Aggregation] https://www.geeksforgeeks.org/association-composition-aggregation-java/
