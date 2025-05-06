@@ -83,7 +83,18 @@
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9c586a82-1d65-4fb8-a4ce-ec94bf36ce74" />
 
-### Virtual Keyword and Virtual Functions
+# Virtual Functions
+- The **virtual** keyword is used in classes to indicate an "agreement" to be overridden by derived classes.
+- A **virtual function** is a function that uses the **virtual keyword** to allow derived classes to override it from the base class during runtime.
+- A **pure virtual function** is a virtual function in a Base Class that is set to 0 with no implementation, which forces sub classes to implement the function.
+
+- An **Abstract Class** Describes any class that contains a virtual function
+
+- An **Interface** is a class with ALL pure virtual functions. Interfaces serve as a blueprint for other classes but can NOT be instantiated itself. Derived classes from an interface must implement ALL of it's methods.
+
+**Interface Example:**
+
+<img width="484" alt="image" src= "https://github.com/user-attachments/assets/6188e099-8388-4d87-b6c2-a4ba271d0445">
 
 ### References and Resources:
 [Encapsulation in C++](https://www.geeksforgeeks.org/encapsulation-in-cpp/)
