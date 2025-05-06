@@ -1,7 +1,8 @@
 # Classes
 
 - A **class** is a programmer-defined data type that encapsulates related data, or **member variables**, and functions that operate on that data (**methods**).
-- Classes describe the properties that all of it's instances, or **objects**, will have. 
+- Classes describe the properties that all of it's instances, or **objects**, will have.
+- **Class variables** are shared among all instances of a class and are declared as **static**, meaning that they retain their value across all objects of a class.
 
 ### Class Declaration
 **A class declaration has the following format:**
@@ -47,6 +48,7 @@ Once an object is declared, it can access members using the *dot operator*:
 
 `sq1.setSide(5);`
 
+- **Instance variables** are variables that belong to an individual object of a class. Each instance of a class gets its own unique copy of the instance variable.
 
 ***
 
