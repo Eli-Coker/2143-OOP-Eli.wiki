@@ -28,7 +28,7 @@
 - Must have **no return type**
 - Must take **no arguments**
 
-### References and Resources:
+# References and Resources:
 _Starting Out with C++ Early Objects - Ninth Edition_ by _Tony Gaddis, Judy Walters, and Godfrey Muganda_
 
 [C++ Constructors vs. Destructors](https://www.geeksforgeeks.org/difference-between-constructor-and-destructor-in-c/)
