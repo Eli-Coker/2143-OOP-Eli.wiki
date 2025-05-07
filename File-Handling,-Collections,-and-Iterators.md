@@ -43,7 +43,7 @@ File I/O (input/output)** in OOP allows reading from and writing to external fil
 
 <img width="484" alt="image" src= "https://github.com/user-attachments/assets/eabc4137-cae2-4c88-8923-b8a5140b3e6f">
 
-# References and Resources
+# References and Resources:
 [File Handling](https://www.geeksforgeeks.org/file-handling-c-classes/)
 
 [Iterators in C++ STL](https://www.geeksforgeeks.org/iterators-c-stl/)
