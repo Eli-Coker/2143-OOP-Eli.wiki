@@ -27,14 +27,18 @@ File I/O (input/output)** in OOP allows reading from and writing to external fil
 # Generics and Templates
 **Generics and templates** allow type-independent programming, enabling reusable code.
 
-Python achieves generics using **type hints** and **duck typing**.
--
+**Python achieves generics using _type hints_ and _duck typing_.**
+
 **Example of Generics in Python:**
 
 <img width="484" alt="image" src= "https://github.com/user-attachments/assets/bd28de6d-60e9-4150-82e7-c224d676e660">
 
-In C++, templates allow defining type-independent functions and classes.
 -
+-
+-
+
+**In C++, templates allow defining type-independent functions and classes.**
+
 **Example of Templates in C++:**
 
 <img width="484" alt="image" src= "https://github.com/user-attachments/assets/eabc4137-cae2-4c88-8923-b8a5140b3e6f">
